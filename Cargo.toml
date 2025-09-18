@@ -1,0 +1,10 @@
+[package]
+name = "fs-vpn-tray"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+network-interface = "2.0.3"
+tray-icon = "0.21.1"
+wallpaper = "3.2.0"
+winit = "0.30.12"
