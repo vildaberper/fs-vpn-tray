@@ -1,3 +1,4 @@
+#![windows_subsystem = "windows"]
 #![allow(unused)]
 
 use std::{process, thread, time::Duration};
